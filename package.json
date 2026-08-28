@@ -1,0 +1,15 @@
+{
+  "name": "corpus-service",
+  "version": "1.0.0",
+  "description": "Deterministic JSONL corpus builder for training data (POST /build-corpus)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
